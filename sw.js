@@ -2,7 +2,7 @@
    App shell + data are precached on install; audio (600 mp3) is cached lazily
    as each clip is played, so install stays fast and offline grows with use.
    Bump CACHE on any shell/data change to invalidate the old cache. */
-const CACHE = 'arabic-app-v7';
+const CACHE = 'arabic-app-v8';
 const SHELL = [
   'app.html',
   'data.json',
