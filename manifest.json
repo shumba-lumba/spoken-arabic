@@ -1,0 +1,18 @@
+{
+  "name": "ערבית מדוברת",
+  "short_name": "ערבית",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdfbf9",
+  "theme_color": "#e0785f",
+  "description": "לימוד ערבית מדוברת פלסטינית — חינם, ללא פרסומות, ללא מעקב.",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
